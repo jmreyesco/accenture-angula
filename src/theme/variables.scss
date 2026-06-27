@@ -1,0 +1,25 @@
+$primary-color: #3880ff;
+$secondary-color: #3dc2ff;
+$tertiary-color: #7044ff;
+$success-color: #10dc60;
+$warning-color: #ffce00;
+$danger-color: #f04141;
+$light-color: #f4f5f8;
+$medium-color: #989aa2;
+$dark-color: #222428;
+
+$font-family: 'Helvetica Neue', Arial, sans-serif;
+
+$border-radius: 8px;
+$box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+$input-background: $light-color;
+$input-border-color: $medium-color;
+$input-focus-border-color: $primary-color;
+
+$button-background: $primary-color;
+$button-color: white;
+$button-border-radius: $border-radius;
+
+$task-completed-color: $success-color;
+$task-pending-color: $danger-color;

@@ -1,0 +1,46 @@
+#task-item.component.scss
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 5px 0;
+  background-color: #f9f9f9;
+  transition: background-color 0.3s;
+
+  &.completed {
+    background-color: #d4edda;
+    text-decoration: line-through;
+    color: #6c757d;
+  }
+
+  &:hover {
+    background-color: #e9ecef;
+  }
+
+  .task-title {
+    font-size: 1.2em;
+    flex-grow: 1;
+    margin-right: 10px;
+  }
+
+  .task-actions {
+    display: flex;
+    gap: 5px;
+
+    button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #007bff;
+      font-size: 1em;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

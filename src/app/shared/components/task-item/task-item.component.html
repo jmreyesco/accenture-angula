@@ -1,0 +1,13 @@
+<strong>Task Item Component Template</strong>
+
+<div class="task-item">
+  <ion-item>
+    <ion-label [class.completed]="task.completed">
+      {{ task.title }}
+    </ion-label>
+    <ion-checkbox slot="start" [(ngModel)]="task.completed" (ionChange)="onCompleteTask()"></ion-checkbox>
+    <ion-button fill="clear" (click)="onDeleteTask()">
+      <ion-icon name="trash"></ion-icon>
+    </ion-button>
+  </ion-item>
+</div>

@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Categories</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="openCategoryModal()">
+        <ion-icon slot="icon-only" name="add"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let category of categories">
+      <app-category-item [category]="category" (edit)="editCategory(category)" (delete)="deleteCategory(category.id)"></app-category-item>
+    </ion-item>
+  </ion-list>
+</ion-content>

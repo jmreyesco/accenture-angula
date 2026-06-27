@@ -1,0 +1,46 @@
+:root {
+  --ion-color-primary: #3880ff;
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-tertiary: #7044ff;
+  --ion-color-success: #10dc60;
+  --ion-color-warning: #ffce00;
+  --ion-color-danger: #f04141;
+  --ion-color-light: #f4f5f8;
+  --ion-color-medium: #989aa2;
+  --ion-color-dark: #222428;
+}
+
+ion-header {
+  background-color: var(--ion-color-primary);
+  color: white;
+}
+
+ion-toolbar {
+  --background: var(--ion-color-primary);
+}
+
+ion-content {
+  --background: var(--ion-color-light);
+  padding: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--ion-color-dark);
+}
+
+button {
+  --background: var(--ion-color-secondary);
+  --color: white;
+}
+
+button:hover {
+  --background: var(--ion-color-tertiary);
+}
+
+.task-list {
+  margin-top: 16px;
+}
+
+.category-list {
+  margin-top: 16px;
+}

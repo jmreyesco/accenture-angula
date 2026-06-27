@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Task Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <form (ngSubmit)="onSubmit()" #taskForm="ngForm">
+    <ion-item>
+      <ion-label position="floating">Task Title</ion-label>
+      <ion-input type="text" [(ngModel)]="task.title" name="title" required></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Description</ion-label>
+      <ion-textarea [(ngModel)]="task.description" name="description"></ion-textarea>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Category</ion-label>
+      <ion-select [(ngModel)]="task.categoryId" name="categoryId">
+        <ion-select-option *ngFor="let category of categories" [value]="category.id">{{ category.name }}</ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-button expand="full" type="submit" [disabled]="!taskForm.form.valid">Save</ion-button>
+  </form>
+
+  <ion-button expand="full" color="danger" (click)="onDelete()">Delete Task</ion-button>
+</ion-content>

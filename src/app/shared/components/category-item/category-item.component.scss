@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 5px 0;
+  background-color: #f9f9f9;
+}
+
+.category-name {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.category-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.category-actions button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: #007bff;
+}
+
+.category-actions button:hover {
+  text-decoration: underline;
+}

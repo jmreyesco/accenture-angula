@@ -1,0 +1,47 @@
+#task-detail.page.scss
+
+.task-detail {
+  padding: 16px;
+}
+
+.task-detail h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.task-detail .form-group {
+  margin-bottom: 12px;
+}
+
+.task-detail .form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.task-detail .form-group input,
+.task-detail .form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.task-detail .form-group textarea {
+  resize: vertical;
+}
+
+.task-detail .button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.task-detail .button-container ion-button {
+  flex: 1;
+  margin-right: 8px;
+}
+
+.task-detail .button-container ion-button:last-child {
+  margin-right: 0;
+}
